@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sem conexão · EstiloFlow</title>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #faf7f2; color: #1b1a1f; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+      main { max-width: 380px; padding: 32px 24px; text-align: center; }
+      .mark { width: 56px; height: 56px; margin: 0 auto 18px; border-radius: 16px; background: #5b2a4e; display: grid; place-items: center; color: #faf7f2; font-weight: 800; font-size: 22px; }
+      h1 { font-size: 22px; margin: 0 0 8px; }
+      p { color: #5a5762; line-height: 1.55; font-size: 14px; margin: 0 0 20px; }
+      button { border: 0; border-radius: 12px; background: #5b2a4e; color: #fff; font-weight: 700; padding: 12px 20px; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="mark">EF</div>
+      <h1>Você está sem conexão</h1>
+      <p>O EstiloFlow precisa de internet para carregar sua agenda e seus dados com segurança. Verifique sua conexão e tente novamente.</p>
+      <button onclick="location.reload()">Tentar novamente</button>
+    </main>
+  </body>
+</html>
